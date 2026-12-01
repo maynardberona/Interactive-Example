@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>JavaScript Interactive Examples</title>
+
+</head>
+<body>
+    <header>
+
+        <div class="logo">
+            <a href="#">&lt;<span class="dev">Dev</span><span class="maynard">Maynard</span>/&gt;</a>
+        </div>
+
+        <div class="header_title">
+            <h1>JavaScript Interactive Examples</h1>
+            <p>Section 1 Lessons</p>
+        </div>
+
+    </header>
+
+        <div class="contact_navigation">
+            <a href="#contact">Let's Talk</a>
+        </div>
+
+    <div class="magazine_layout">
+            <aside class="magazine_left">
+                <p>JAVASCRIPT / 01</p>
+                <h2>THE ART OF INTERACTION</h2>
+                <p>Explore the fundamentals of JavaScript through practical examples.</p>
+                <img class="magazine_image1" src="images/developer-workspace.jpg" alt="Developer workspace">
+                <img class="magazine_image2" src="images/developer-workspace1.jpg" alt="Developer setup">
+                <img class="magazine_image3" src="images/developer-workspace2.jpg" alt="Developer coding">
+                <div class="magazine_divider"></div>
+            </aside>
+
+        <main class="main_container">
+
+        <!-- TOGGLE MENU SECTION -->
+            <section class="activity_card menu_card">
+
+                <h2>Toggle Menu</h2>
+                    <div class="menu_controls">
+
+                            <p class="menu_hint">
+                            <span>Click here!</span>
+                                <span class="menu_arrow">
+                                    <i class="bx bx-down-arrow-alt"></i>
+                                </span>
+                            </p>
+
+                        <button id="menuButton" title="Toggle Menu">
+                            <i class="bx bx-menu"></i>
+                        </button>
+
+                    </div>
+
+                    <!-- The menu -->
+            
+                <ul id="menu" style="display: none;">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+            </section>
+        
+
+        <!-- ALLERT BUTTON SECTION -->
+            <section class="activity_card alert_card">
+                
+                <h2>Show Alert</h2>
+                    <div class="alert_controls">
+
+                        <p class="alert_hint">
+                            <span>Click here!</span>
+                            <span class="alert_arrow">
+                                <i class="bx bx-down-arrow-alt"></i>
+                            </span>
+                        </p>
+
+                        <button id="alertButton" title="Show Alert">
+                            <i class="bx bx-error-circle"></i>
+                        </button>
+                    </div>
+            </section>
+
+        <!-- INCREMENT & DECREMENT W/ COUNTER SECTION -->
+                <!-- Button to increment and decrement the counter -->
+            <section class="activity_card counter_controls_card">
+                <h2>Increment & Decrement</h2>
+                    <div class="counter_buttons">
+                        <button id="incrementButton" title="Increment">
+                            <i class="bx bx-plus"></i>
+                        </button>
+                        <button id="decrementButton" title="Decrement">
+                            <i class="bx bx-minus"></i>
+                        </button>
+                    </div>
+
+                    <p>Counter: <span id="counter">0</span></p>
+
+            </section>
+
+        <!-- FORM NAME INPUT -->
+            <section class="activity_card greeting_card">
+                <h2>Personalized Greetings</h2>
+                <label for="username">Enter your name:</label>
+                <input type="text" id="username" placeholder="Type your name...">
+                <button id="greetButton">Greet Me</button>
+
+                <!-- Section where the greeting will apear -->
+                <p id="greetingMessage"></p>
+            </section>
+                
+        <!-- ADD PARAGRAPH BUTTON SECTION -->
+            <section class="activity_card paragraph_card">
+                <h2>Add Paragraph</h2>
+                <button id="addParagraphButton">Add Paragraph</button>
+
+                    <!-- Section where the new paragraph will be added -->
+                <div id="paragraphContainer"></div>
+            </section>
+
+        <!-- RESET BUTTON SECTION -->
+        
+                <button id="resetButton">
+                    <i class="bx bx-reset"></i>
+                        Reset
+                </button>
+
+        </main>
+            <aside class="magazine_right">
+                <p>CREATIVE DEVELOPMENT</p>
+                <h2>BUILD. CREATE. INTERACT.</h2>
+                <p>A collection of interactive JavaScript exercises.</p>
+                <br>
+                <img class="magazine_right_image1" src="images/coding-screen.jpg" alt="JavaScript code on screen">
+                <img class="magazine_right_image2" src="images/developer-working.jpg" alt="Developer working">
+                <img class="magazine_right_image3" src="images/programming-setup.jpg" alt="programming setup">
+                <div class="magazine_divider"></div>
+            </aside>
+    </div>
+
+        <!-- CONTACT SECTION -->
+
+         <section class="contact_section" id="contact">
+            <h2>Get in Touch</h2>
+            <p>Let's connect and start a conversation.</p>
+
+                <div class="contact_column">
+
+                    <div class="contact_left">
+                        
+                        <p>
+                            <i class="bx bxl-facebook-circle"></i>
+                            Facebook: <a href="https://www.facebook.com/maynard.berona" target="_blank">Visit my Facebook</a>
+                        </p>
+                        
+                        <p>
+                            <i class="bx bx-envelope"></i>
+                            Email: <a href="mailto:maynard.gtg@gmail.com">maynard.gtg@gmail.com</a>
+                        </p>
+                    </div>
+
+                    <div class="contact_right">
+
+                        <p>
+                            <i class="bx bx-map"></i>
+                            Province: Benguet
+                        </p>
+
+                        <p>
+                            <i class="bx bx-buildings"></i>
+                            City: Baguio City
+                        </p>
+                    </div>
+
+                    <div class="contact_country">
+                        <p>
+                            <i class="bx bx-globe"></i>
+                            Country: Philippines
+                        </p>
+                    </div>
+
+        <!-- BACK TO TOP BUTTON -->
+
+                    <div class="back_to_top">
+                        <a href="#">Back to Top <i class="bx bx-up-arrow-alt"></i></a>
+                    </div>        
+                </div>
+         </section>
+
+        <!-- FOOTER SECTION -->
+
+            <footer>
+                <p>&copy; 2026 Maynard. All Rights Reserved.</p>
+                <p>Designed & Built <span>with code.</span></p>
+            </footer>
+
+<!-- Link to external JavaScript file -->
+ <script src="script.js"></script>
+</body>
+</html>
